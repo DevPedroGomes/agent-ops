@@ -12,7 +12,7 @@ Not an agent framework. It does not compete with LangChain, Agno or the OpenAI
 SDK, and it does not care which one you use. It is the layer underneath, the
 part you write after the first outage.
 
-Extracted from a document Q&A platform serving live traffic, then generalized.
+Extracted from BrainHub, a document Q&A app I run as a public demo, then generalized.
 The extraction found a bug that was in production at the time; see
 [Design decisions](#design-decisions).
 
