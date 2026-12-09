@@ -263,8 +263,8 @@ order that writes the marker before the charge. CI runs them on Python 3.11,
 
 ### History
 
-This repository started as `agent-ops`, three primitives extracted from a
-production document Q&A service: a daily call counter, an append-only
+This repository started as `agent-ops`, three primitives extracted from
+BrainHub, a document Q&A app run as a public demo: a daily call counter, an append-only
 decision trail and a durable job queue. Version 0.4.0 keeps the idea that
 mattered (a spending cap that refuses rather than guesses) and rebuilds it as
 a dollar-denominated, multi-budget library. The earlier code remains
