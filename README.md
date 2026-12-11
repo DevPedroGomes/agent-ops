@@ -1,7 +1,7 @@
 # pennyguard
 
-[![CI](https://github.com/DevPedroGomes/agent-ops/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DevPedroGomes/agent-ops/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/DevPedroGomes/agent-ops/blob/main/LICENSE)
+[![CI](https://github.com/DevPedroGomes/pennyguard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DevPedroGomes/pennyguard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/DevPedroGomes/pennyguard/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)
 
 **Hard dollar budgets for LLM calls, enforced atomically across every worker
@@ -51,14 +51,14 @@ response = await guard.call(
 
 Try it offline from a clone: `pip install -e .`, then
 `python examples/quickstart.py`. For a full app, see
-[`examples/fastapi_anthropic.py`](https://github.com/DevPedroGomes/agent-ops/blob/main/examples/fastapi_anthropic.py).
+[`examples/fastapi_anthropic.py`](https://github.com/DevPedroGomes/pennyguard/blob/main/examples/fastapi_anthropic.py).
 
 ## Install
 
 Not on PyPI yet. Install from this repository:
 
 ```bash
-pip install "pennyguard[redis] @ git+https://github.com/DevPedroGomes/agent-ops@main"
+pip install "pennyguard[redis] @ git+https://github.com/DevPedroGomes/pennyguard@main"
 ```
 
 In production, pin a commit: replace `main` with its SHA. Python 3.11 or
@@ -196,7 +196,7 @@ pricing = Pricing.from_litellm("model_prices_and_context_window.json")
 Cache reads and writes, one-hour cache writes, long-context tiers, fast,
 priority and flex rates, and audio tokens are all priced. Anything the table
 cannot price keeps the estimate rather than being billed as standard text.
-Details in [Pricing and usage](https://github.com/DevPedroGomes/agent-ops/blob/main/docs/pricing.md).
+Details in [Pricing and usage](https://github.com/DevPedroGomes/pennyguard/blob/main/docs/pricing.md).
 
 ## Errors and HTTP status codes
 
@@ -238,10 +238,10 @@ model, refusals by budget, and calls let through by `fail_open`.
 
 ## More documentation
 
-* [Pricing and usage](https://github.com/DevPedroGomes/agent-ops/blob/main/docs/pricing.md):
+* [Pricing and usage](https://github.com/DevPedroGomes/pennyguard/blob/main/docs/pricing.md):
   price tables, versioned names, cache and long-context prices, rate
   variants, audio, estimates, and how usage is read from each provider.
-* [Running it in production](https://github.com/DevPedroGomes/agent-ops/blob/main/docs/production.md):
+* [Running it in production](https://github.com/DevPedroGomes/pennyguard/blob/main/docs/production.md):
   Redis clients and retries, client disconnects, reservation lifetime,
   Redis Cluster, key expiry, and the limitations.
 
@@ -269,9 +269,9 @@ decision trail and a durable job queue. Version 0.4.0 keeps the idea that
 mattered (a spending cap that refuses rather than guesses) and rebuilds it as
 a dollar-denominated, multi-budget library. The earlier code remains
 installable from the `v0.3.0` tag, and
-[CHANGELOG.md](https://github.com/DevPedroGomes/agent-ops/blob/main/CHANGELOG.md)
+[CHANGELOG.md](https://github.com/DevPedroGomes/pennyguard/blob/main/CHANGELOG.md)
 has the details.
 
 ## License
 
-MIT. See [LICENSE](https://github.com/DevPedroGomes/agent-ops/blob/main/LICENSE).
+MIT. See [LICENSE](https://github.com/DevPedroGomes/pennyguard/blob/main/LICENSE).

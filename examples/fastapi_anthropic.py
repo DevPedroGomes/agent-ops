@@ -1,6 +1,6 @@
 """A FastAPI endpoint with per-tenant dollar limits on Claude calls.
 
-    pip install "pennyguard[redis] @ git+https://github.com/DevPedroGomes/agent-ops@main"
+    pip install "pennyguard[redis] @ git+https://github.com/DevPedroGomes/pennyguard@main"
     pip install anthropic fastapi uvicorn
     uvicorn examples.fastapi_anthropic:app --workers 4
 

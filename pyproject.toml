@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/DevPedroGomes/agent-ops"
-Changelog = "https://github.com/DevPedroGomes/agent-ops/blob/main/CHANGELOG.md"
-Issues = "https://github.com/DevPedroGomes/agent-ops/issues"
+Repository = "https://github.com/DevPedroGomes/pennyguard"
+Changelog = "https://github.com/DevPedroGomes/pennyguard/blob/main/CHANGELOG.md"
+Issues = "https://github.com/DevPedroGomes/pennyguard/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
